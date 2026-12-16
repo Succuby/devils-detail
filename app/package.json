@@ -72,5 +72,6 @@
     "portable": {
       "artifactName": "Devils-Detail-Portable-${version}.${ext}"
     }
-  }
+  },
+  "license": "MIT"
 }

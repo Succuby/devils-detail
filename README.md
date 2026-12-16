@@ -26,3 +26,7 @@ npm run dist         # → app\dist\Devils-Detail-Setup-<version>.exe
 ```
 
 More detail: [`app/README.md`](app/README.md). Full spec: [`prd.md`](prd.md). Saved ideas: [`ideas.md`](ideas.md).
+
+## License
+
+MIT, © 2026 Tomoroga Cezar-Severus. See [LICENSE](LICENSE).
